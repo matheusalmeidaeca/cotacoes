@@ -1,15 +1,15 @@
 {
- "updatedAt": "2026-11-28T19:39:02.536124+00:00",
- "updatedAtMs": 1795894742536,
+ "updatedAt": "2026-11-29T05:58:06.925408+00:00",
+ "updatedAtMs": 1795931886925,
  "quotes": {
   "BBAS3": {
-   "price": 16.86,
+   "price": 16.81,
    "src": "b3",
    "divMonthly": 0.0477,
    "divSrc": "b3"
   },
   "ITUB4": {
-   "price": 42.85,
+   "price": 42.67,
    "src": "b3",
    "divMonthly": 0.2624,
    "divSrc": "b3"
@@ -21,7 +21,7 @@
    "divSrc": "b3"
   },
   "CPFE3": {
-   "price": 45.59,
+   "price": 45.46,
    "src": "b3",
    "divMonthly": 0.311,
    "divSrc": "b3"
@@ -33,7 +33,7 @@
    "divSrc": "b3"
   },
   "BBSE3": {
-   "price": 37.26,
+   "price": 37.28,
    "src": "b3",
    "divMonthly": 0.3825,
    "divSrc": "b3"
@@ -51,7 +51,7 @@
    "divSrc": "statusinvest"
   },
   "KNRI11": {
-   "price": 151.5,
+   "price": 151.38,
    "src": "b3",
    "divMonthly": 1.1092,
    "divSrc": "statusinvest"
@@ -63,25 +63,25 @@
    "divSrc": "statusinvest"
   },
   "VISC11": {
-   "price": 103.15,
+   "price": 102.89,
    "src": "b3",
    "divMonthly": 0.835,
    "divSrc": "statusinvest"
   },
   "BTLG11": {
-   "price": 98.35,
+   "price": 97.92,
    "src": "b3",
    "divMonthly": 0.805,
    "divSrc": "statusinvest"
   },
   "GGRC11": {
-   "price": 8.61,
+   "price": 8.59,
    "src": "b3",
    "divMonthly": 0.1,
    "divSrc": "statusinvest"
   },
   "RBRP11": {
-   "price": 48.01,
+   "price": 48.02,
    "src": "b3",
    "divMonthly": 0.3833,
    "divSrc": "statusinvest"
@@ -111,13 +111,13 @@
    "divSrc": "statusinvest"
   },
   "KNIP11": {
-   "price": 88.75,
+   "price": 89.31,
    "src": "b3",
    "divMonthly": 0.85,
    "divSrc": "statusinvest"
   },
   "HGCR11": {
-   "price": 89.74,
+   "price": 89.66,
    "src": "b3",
    "divMonthly": 0.975,
    "divSrc": "statusinvest"
@@ -135,7 +135,7 @@
    "divSrc": "b3"
   },
   "EGIE3": {
-   "price": 26.55,
+   "price": 26.54,
    "src": "b3",
    "divMonthly": 0.0933,
    "divSrc": "b3"
@@ -147,7 +147,7 @@
    "divSrc": "b3"
   },
   "ALUP11": {
-   "price": 34.57,
+   "price": 34.56,
    "src": "b3",
    "divMonthly": 0.1083,
    "divSrc": "b3"
@@ -159,13 +159,13 @@
    "divSrc": null
   },
   "EQTL3": {
-   "price": 38.58,
+   "price": 38.33,
    "src": "b3",
    "divMonthly": 0.0111,
    "divSrc": "b3"
   },
   "SBSP3": {
-   "price": 29.98,
+   "price": 29.94,
    "src": "b3",
    "divMonthly": 0.2898,
    "divSrc": "b3"
@@ -183,7 +183,7 @@
    "divSrc": "b3"
   },
   "VIVT3": {
-   "price": 34.92,
+   "price": 34.91,
    "src": "b3",
    "divMonthly": 0.2052,
    "divSrc": "b3"
@@ -201,7 +201,7 @@
    "divSrc": "b3"
   },
   "BBDC4": {
-   "price": 16.04,
+   "price": 16.05,
    "src": "b3",
    "divMonthly": 0.1314,
    "divSrc": "b3"
@@ -219,7 +219,7 @@
    "divSrc": "b3"
   },
   "B3SA3": {
-   "price": 17.26,
+   "price": 17.36,
    "src": "b3",
    "divMonthly": 0.0752,
    "divSrc": "b3"
@@ -231,31 +231,31 @@
    "divSrc": "b3"
   },
   "PETR4": {
-   "price": 42.23,
+   "price": 42.27,
    "src": "b3",
    "divMonthly": 0.3046,
    "divSrc": "b3"
   },
   "VALE3": {
-   "price": 57.2,
+   "price": 57.18,
    "src": "b3",
    "divMonthly": 0.4677,
    "divSrc": "b3"
   },
   "ABEV3": {
-   "price": 16.28,
+   "price": 16.29,
    "src": "b3",
    "divMonthly": 0.1042,
    "divSrc": "statusinvest"
   },
   "KLBN11": {
-   "price": 16.87,
+   "price": 16.82,
    "src": "b3",
    "divMonthly": 0.076,
    "divSrc": "statusinvest"
   },
   "SUZB3": {
-   "price": 52.1,
+   "price": 52.16,
    "src": "b3",
    "divMonthly": 0.0934,
    "divSrc": "b3"
@@ -273,7 +273,7 @@
    "divSrc": "statusinvest"
   },
   "LVBI11": {
-   "price": 104.74,
+   "price": 104.01,
    "src": "b3",
    "divMonthly": 0.7625,
    "divSrc": "statusinvest"
@@ -285,25 +285,25 @@
    "divSrc": "statusinvest"
   },
   "HGRU11": {
-   "price": 117.74,
+   "price": 118.0,
    "src": "b3",
    "divMonthly": 0.9917,
    "divSrc": "statusinvest"
   },
   "TRXF11": {
-   "price": 57.28,
+   "price": 57.02,
    "src": "b3",
    "divMonthly": 0.9833,
    "divSrc": "statusinvest"
   },
   "ALZR11": {
-   "price": 9.88,
+   "price": 9.89,
    "src": "b3",
    "divMonthly": 0.0839,
    "divSrc": "statusinvest"
   },
   "HSML11": {
-   "price": 84.09,
+   "price": 83.62,
    "src": "b3",
    "divMonthly": 0.7258,
    "divSrc": "statusinvest"
@@ -315,13 +315,13 @@
    "divSrc": "statusinvest"
   },
   "HGBS11": {
-   "price": 17.9,
+   "price": 17.86,
    "src": "b3",
    "divMonthly": 0.1658,
    "divSrc": "statusinvest"
   },
   "PVBI11": {
-   "price": 68.2,
+   "price": 67.59,
    "src": "b3",
    "divMonthly": 0.4092,
    "divSrc": "statusinvest"
@@ -351,13 +351,13 @@
    "divSrc": "statusinvest"
   },
   "RECR11": {
-   "price": 69.99,
+   "price": 69.9,
    "src": "b3",
    "divMonthly": 0.89,
    "divSrc": "statusinvest"
   },
   "MCCI11": {
-   "price": 90.49,
+   "price": 90.32,
    "src": "b3",
    "divMonthly": 1.0,
    "divSrc": "statusinvest"
@@ -375,7 +375,7 @@
    "divSrc": "statusinvest"
   },
   "VRTA11": {
-   "price": 67.37,
+   "price": 67.64,
    "src": "b3",
    "divMonthly": 0.85,
    "divSrc": "statusinvest"
