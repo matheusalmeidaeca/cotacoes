@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-12T21:42:52.446260+00:00",
- "updatedAtMs": 1797111772446,
+ "updatedAt": "2026-12-13T12:00:06.747489+00:00",
+ "updatedAtMs": 1797163206747,
  "quotes": {
   "BBAS3": {
    "price": 15.33,
@@ -179,7 +179,7 @@
   "CSMG3": {
    "price": 61.26,
    "src": "b3",
-   "divMonthly": 0.1661,
+   "divMonthly": 0.0918,
    "divSrc": "b3"
   },
   "VIVT3": {
@@ -233,7 +233,7 @@
   "PETR4": {
    "price": 39.8,
    "src": "b3",
-   "divMonthly": 0.3046,
+   "divMonthly": 0.226,
    "divSrc": "b3"
   },
   "VALE3": {
