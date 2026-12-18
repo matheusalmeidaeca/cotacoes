@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-17T22:15:54.680892+00:00",
- "updatedAtMs": 1797545754680,
+ "updatedAt": "2026-12-18T01:24:11.988826+00:00",
+ "updatedAtMs": 1797557051988,
  "quotes": {
   "BBAS3": {
    "price": 15.23,
@@ -185,7 +185,7 @@
   "VIVT3": {
    "price": 35.26,
    "src": "b3",
-   "divMonthly": 0.2052,
+   "divMonthly": 0.1961,
    "divSrc": "b3"
   },
   "TIMS3": {
