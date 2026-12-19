@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-19T16:38:29.278002+00:00",
- "updatedAtMs": 1797698309278,
+ "updatedAt": "2026-12-19T21:20:09.090204+00:00",
+ "updatedAtMs": 1797715209090,
  "quotes": {
   "BBAS3": {
    "price": 15.03,
@@ -35,7 +35,7 @@
   "BBSE3": {
    "price": 35.8,
    "src": "b3",
-   "divMonthly": 0.3825,
+   "divMonthly": 0.1653,
    "divSrc": "b3"
   },
   "VBBR3": {
