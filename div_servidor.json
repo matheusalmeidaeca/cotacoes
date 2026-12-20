@@ -24,10 +24,10 @@
   "atMs": 1797713756458
  },
  "CMIG4": {
-  "total12m": 1.1394,
-  "divMonthly": 0.0949,
+  "total12m": 0.7567,
+  "divMonthly": 0.0631,
   "src": "b3",
-  "atMs": 1797629963945
+  "atMs": 1797738809532
  },
  "BBSE3": {
   "total12m": 1.9833,
@@ -63,25 +63,25 @@
   "total12m": 1.7425,
   "divMonthly": 0.1452,
   "src": "b3",
-  "atMs": 1797628731225
+  "atMs": 1797738809532
  },
  "ALUP11": {
-  "total12m": 1.65,
-  "divMonthly": 0.1375,
+  "total12m": 1.1,
+  "divMonthly": 0.0917,
   "src": "b3",
-  "atMs": 1797628731225
+  "atMs": 1797738809532
  },
  "EQTL3": {
   "total12m": 0.1333,
   "divMonthly": 0.0111,
   "src": "b3",
-  "atMs": 1797628731225
+  "atMs": 1797738809532
  },
  "SBSP3": {
-  "total12m": 4.2272,
-  "divMonthly": 0.3523,
+  "total12m": 1.5833,
+  "divMonthly": 0.1319,
   "src": "b3",
-  "atMs": 1797628731225
+  "atMs": 1797738809532
  },
  "SAPR11": {
   "total12m": 0.7672,
@@ -93,37 +93,37 @@
   "total12m": 1.1017,
   "divMonthly": 0.0918,
   "src": "b3",
-  "atMs": 1797629963945
+  "atMs": 1797738809532
  },
  "VIVT3": {
   "total12m": 2.3532,
   "divMonthly": 0.1961,
   "src": "b3",
-  "atMs": 1797629963945
+  "atMs": 1797738809532
  },
  "TIMS3": {
   "total12m": 0.5474,
   "divMonthly": 0.0456,
   "src": "b3",
-  "atMs": 1797628731225
+  "atMs": 1797738809532
  },
  "CXSE3": {
   "total12m": 1.03,
   "divMonthly": 0.0858,
   "src": "b3",
-  "atMs": 1797628731225
+  "atMs": 1797738809532
  },
  "BBDC4": {
-  "total12m": 1.5955,
-  "divMonthly": 0.133,
+  "total12m": 1.0005,
+  "divMonthly": 0.0834,
   "src": "b3",
-  "atMs": 1797628731225
+  "atMs": 1797738809532
  },
  "BPAC11": {
   "total12m": 1.5418,
   "divMonthly": 0.1285,
   "src": "b3",
-  "atMs": 1797628731225
+  "atMs": 1797738809532
  },
  "ITSA4": {
   "total12m": 0.351,
