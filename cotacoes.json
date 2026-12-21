@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-20T21:15:38.470200+00:00",
- "updatedAtMs": 1797801338470,
+ "updatedAt": "2026-12-21T04:20:08.515023+00:00",
+ "updatedAtMs": 1797826808515,
  "quotes": {
   "BBAS3": {
    "price": 15.03,
@@ -143,7 +143,7 @@
   "ISAE4": {
    "price": 25.91,
    "src": "b3",
-   "divMonthly": 0.1452,
+   "divMonthly": 0.0826,
    "divSrc": "b3"
   },
   "ALUP11": {
