@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T23:42:26.075505+00:00",
- "updatedAtMs": 1798069346075,
+ "updatedAt": "2026-12-24T05:08:27.841840+00:00",
+ "updatedAtMs": 1798088907841,
  "quotes": {
   "BBAS3": {
    "price": 14.47,
@@ -209,7 +209,7 @@
   "BPAC11": {
    "price": 54.75,
    "src": "b3",
-   "divMonthly": 0.1285,
+   "divMonthly": 0.1079,
    "divSrc": "b3"
   },
   "ITSA4": {
