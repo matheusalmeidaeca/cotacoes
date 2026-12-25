@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-25T04:54:55.855091+00:00",
- "updatedAtMs": 1798174495855,
+ "updatedAt": "2026-12-25T13:12:20.602691+00:00",
+ "updatedAtMs": 1798204340602,
  "quotes": {
   "BBAS3": {
    "price": 14.47,
@@ -221,7 +221,7 @@
   "B3SA3": {
    "price": 15.3,
    "src": "b3",
-   "divMonthly": 0.0752,
+   "divMonthly": 0.0435,
    "divSrc": "b3"
   },
   "RADL3": {
