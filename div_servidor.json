@@ -3,25 +3,25 @@
   "total12m": 0.5727,
   "divMonthly": 0.0477,
   "src": "b3",
-  "atMs": 1798638332142
+  "atMs": 1798725484934
  },
  "ITUB4": {
-  "total12m": 0.7108,
-  "divMonthly": 0.0592,
+  "total12m": 0.7289,
+  "divMonthly": 0.0607,
   "src": "b3",
-  "atMs": 1798638332142
+  "atMs": 1798725484934
  },
  "TAEE11": {
   "total12m": 5.207,
   "divMonthly": 0.4339,
   "src": "b3",
-  "atMs": 1798638332142
+  "atMs": 1798725484934
  },
  "CPFE3": {
   "total12m": 3.7315,
   "divMonthly": 0.311,
   "src": "b3",
-  "atMs": 1798638332142
+  "atMs": 1798725484934
  },
  "CMIG4": {
   "total12m": 0.7567,
@@ -33,31 +33,31 @@
   "total12m": 1.9833,
   "divMonthly": 0.1653,
   "src": "b3",
-  "atMs": 1798638332142
+  "atMs": 1798725484934
  },
  "VBBR3": {
-  "total12m": 1.214,
-  "divMonthly": 0.1012,
+  "total12m": 2.5567,
+  "divMonthly": 0.2131,
   "src": "b3",
-  "atMs": 1798638332142
+  "atMs": 1798725484934
  },
  "WEGE3": {
-  "total12m": 0.3118,
-  "divMonthly": 0.026,
+  "total12m": 0.3993,
+  "divMonthly": 0.0333,
   "src": "b3",
-  "atMs": 1798638332142
+  "atMs": 1798725484934
  },
  "PSSA3": {
-  "total12m": 2.4619,
-  "divMonthly": 0.2052,
+  "total12m": 2.9927,
+  "divMonthly": 0.2494,
   "src": "b3",
-  "atMs": 1798638332142
+  "atMs": 1798725484934
  },
  "EGIE3": {
-  "total12m": 1.0325,
-  "divMonthly": 0.086,
+  "total12m": 1.1049,
+  "divMonthly": 0.0921,
   "src": "b3",
-  "atMs": 1798638332142
+  "atMs": 1798725484934
  },
  "ISAE4": {
   "total12m": 0.9908,
@@ -129,42 +129,42 @@
   "total12m": 0.351,
   "divMonthly": 0.0292,
   "src": "b3",
-  "atMs": 1798638332142
+  "atMs": 1798725484934
  },
  "B3SA3": {
-  "total12m": 0.5222,
-  "divMonthly": 0.0435,
+  "total12m": 0.709,
+  "divMonthly": 0.0591,
   "src": "b3",
-  "atMs": 1798638332142
+  "atMs": 1798725484934
  },
  "RADL3": {
-  "total12m": 0.293,
-  "divMonthly": 0.0244,
+  "total12m": 0.3879,
+  "divMonthly": 0.0323,
   "src": "b3",
-  "atMs": 1798638332142
+  "atMs": 1798725484934
  },
  "PETR4": {
-  "total12m": 2.7122,
-  "divMonthly": 0.226,
+  "total12m": 5.1099,
+  "divMonthly": 0.4258,
   "src": "b3",
-  "atMs": 1798638332142
+  "atMs": 1798725484934
  },
  "VALE3": {
   "total12m": 2.0307,
   "divMonthly": 0.1692,
   "src": "b3",
-  "atMs": 1798638332142
+  "atMs": 1798725484934
  },
  "SUZB3": {
-  "total12m": 0.0046,
-  "divMonthly": 0.0004,
+  "total12m": 0.9032,
+  "divMonthly": 0.0753,
   "src": "b3",
-  "atMs": 1798638332142
+  "atMs": 1798725484934
  },
  "RENT3": {
-  "total12m": 1.6138,
-  "divMonthly": 0.1345,
+  "total12m": 2.1948,
+  "divMonthly": 0.1829,
   "src": "b3",
-  "atMs": 1798638332142
+  "atMs": 1798725484934
  }
 }

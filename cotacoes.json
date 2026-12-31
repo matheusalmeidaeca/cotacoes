@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T05:18:49.046296+00:00",
- "updatedAtMs": 1798694329046,
+ "updatedAt": "2026-12-31T13:59:49.753920+00:00",
+ "updatedAtMs": 1798725589753,
  "quotes": {
   "BBAS3": {
    "price": 14.79,
@@ -11,7 +11,7 @@
   "ITUB4": {
    "price": 39.44,
    "src": "b3",
-   "divMonthly": 0.0592,
+   "divMonthly": 0.0607,
    "divSrc": "b3"
   },
   "TAEE11": {
@@ -41,7 +41,7 @@
   "VBBR3": {
    "price": 33.7,
    "src": "b3",
-   "divMonthly": 0.1012,
+   "divMonthly": 0.2131,
    "divSrc": "b3"
   },
   "HGLG11": {
@@ -125,19 +125,19 @@
   "WEGE3": {
    "price": 47.35,
    "src": "b3",
-   "divMonthly": 0.026,
+   "divMonthly": 0.0333,
    "divSrc": "b3"
   },
   "PSSA3": {
    "price": 40.61,
    "src": "b3",
-   "divMonthly": 0.2052,
+   "divMonthly": 0.2494,
    "divSrc": "b3"
   },
   "EGIE3": {
    "price": 26.27,
    "src": "b3",
-   "divMonthly": 0.086,
+   "divMonthly": 0.0921,
    "divSrc": "b3"
   },
   "ISAE4": {
@@ -221,19 +221,19 @@
   "B3SA3": {
    "price": 15.41,
    "src": "b3",
-   "divMonthly": 0.0435,
+   "divMonthly": 0.0591,
    "divSrc": "b3"
   },
   "RADL3": {
    "price": 15.95,
    "src": "b3",
-   "divMonthly": 0.0244,
+   "divMonthly": 0.0323,
    "divSrc": "b3"
   },
   "PETR4": {
    "price": 41.73,
    "src": "b3",
-   "divMonthly": 0.226,
+   "divMonthly": 0.4258,
    "divSrc": "b3"
   },
   "VALE3": {
@@ -257,13 +257,13 @@
   "SUZB3": {
    "price": 48.78,
    "src": "b3",
-   "divMonthly": 0.0004,
+   "divMonthly": 0.0753,
    "divSrc": "b3"
   },
   "RENT3": {
    "price": 28.03,
    "src": "b3",
-   "divMonthly": 0.1345,
+   "divMonthly": 0.1829,
    "divSrc": "b3"
   },
   "XPLG11": {
