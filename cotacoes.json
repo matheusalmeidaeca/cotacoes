@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T00:37:32.535179+00:00",
- "updatedAtMs": 1798677452535,
+ "updatedAt": "2026-12-31T05:18:49.046296+00:00",
+ "updatedAtMs": 1798694329046,
  "quotes": {
   "BBAS3": {
    "price": 14.79,
@@ -161,7 +161,7 @@
   "EQTL3": {
    "price": 34.73,
    "src": "b3",
-   "divMonthly": 0.0111,
+   "divMonthly": 0.0257,
    "divSrc": "b3"
   },
   "SBSP3": {
@@ -173,7 +173,7 @@
   "SAPR11": {
    "price": 34.01,
    "src": "b3",
-   "divMonthly": 0.0639,
+   "divMonthly": 0.0507,
    "divSrc": "b3"
   },
   "CSMG3": {
