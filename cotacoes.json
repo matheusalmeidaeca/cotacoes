@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T13:59:49.753920+00:00",
- "updatedAtMs": 1798725589753,
+ "updatedAt": "2026-12-31T19:44:40.413170+00:00",
+ "updatedAtMs": 1798746280413,
  "quotes": {
   "BBAS3": {
    "price": 14.79,
@@ -29,7 +29,7 @@
   "CMIG4": {
    "price": 10.95,
    "src": "b3",
-   "divMonthly": 0.0631,
+   "divMonthly": 0.082,
    "divSrc": "b3"
   },
   "BBSE3": {
@@ -143,7 +143,7 @@
   "ISAE4": {
    "price": 26.15,
    "src": "b3",
-   "divMonthly": 0.0826,
+   "divMonthly": 0.1078,
    "divSrc": "b3"
   },
   "ALUP11": {
@@ -179,19 +179,19 @@
   "CSMG3": {
    "price": 56.93,
    "src": "b3",
-   "divMonthly": 0.0918,
+   "divMonthly": 0.106,
    "divSrc": "b3"
   },
   "VIVT3": {
    "price": 35.76,
    "src": "b3",
-   "divMonthly": 0.1961,
+   "divMonthly": 0.2144,
    "divSrc": "b3"
   },
   "TIMS3": {
    "price": 21.84,
    "src": "b3",
-   "divMonthly": 0.0456,
+   "divMonthly": 0.0609,
    "divSrc": "b3"
   },
   "CXSE3": {
@@ -203,7 +203,7 @@
   "BBDC4": {
    "price": 14.04,
    "src": "b3",
-   "divMonthly": 0.0834,
+   "divMonthly": 0.1139,
    "divSrc": "b3"
   },
   "BPAC11": {
